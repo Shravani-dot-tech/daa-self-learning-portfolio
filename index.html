@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DAA Self-Learning Portfolio by Shravani Killekar">
+  <title>DAA Self-Learning Portfolio | Shravani Killekar</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="home">
+    <div class="container header-inner">
+      <div>
+        <p class="eyebrow">SEMESTER III · 2026–2027</p>
+        <h1>Design and Analysis<br>of Algorithms</h1>
+        <p class="subtitle">Self-Learning Portfolio</p>
+        <p class="student-line"><strong>Shravani Killekar</strong> · Computer Science Engineering</p>
+        <p class="student-line">KLE Technological University, Dr. M. S. Sheshgiri Campus, Belagavi</p>
+      </div>
+      <a class="outline-button" href="#about">Explore portfolio ↓</a>
+    </div>
+  </header>
+
+  <nav class="main-nav" aria-label="Main navigation">
+    <div class="container nav-inner">
+      <a class="brand" href="#home">DAA Portfolio</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a><a href="#theory">Theory</a><a href="#labs">Lab Experiments</a>
+        <a href="#results">Results</a><a href="#references">References</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="intro-grid" id="about">
+      <div>
+        <p class="eyebrow">01 / ABOUT</p>
+        <h2>About this portfolio</h2>
+        <p>This portfolio documents my learning in Design and Analysis of Algorithms. It brings together algorithm concepts, C++ implementations, dry runs, test cases, complexity analysis and performance observations.</p>
+        <p>The aim is to understand how algorithms solve problems and how their efficiency changes with input size.</p>
+      </div>
+      <aside class="profile-card">
+        <h3>Student details</h3>
+        <dl>
+          <dt>Name</dt><dd>Shravani Killekar</dd>
+          <dt>Programme</dt><dd>B.E. Computer Science Engineering</dd>
+          <dt>Course</dt><dd>Design and Analysis of Algorithms</dd>
+          <dt>Institution</dt><dd>KLE Technological University, Belagavi</dd>
+          <dt>Roll number</dt><dd>[Add your roll number]</dd>
+          <dt>Academic year</dt><dd>2026–2027</dd>
+        </dl>
+        <p><a href="https://github.com/Shravani-dot-tech" target="_blank" rel="noopener">GitHub profile ↗</a></p>
+      </aside>
+    </section>
+
+    <section id="theory">
+      <div class="section-heading">
+        <p class="eyebrow">02 / THEORY</p>
+        <h2>Theory topics</h2>
+        <p>Core ideas, problem-solving methods and applications covered in the course.</p>
+      </div>
+      <div class="card-grid">
+        <article class="content-card">
+          <span class="number">T01</span><h3>Master Theorem</h3>
+          <p>Master Theorem is used to find the asymptotic complexity of many divide-and-conquer recurrences of the form T(n) = aT(n/b) + f(n).</p>
+          <h4>Cases</h4>
+          <ul><li>If f(n) is polynomially smaller than n<sup>log<sub>b</sub>a</sup>, then T(n) = Θ(n<sup>log<sub>b</sub>a</sup>).</li><li>If f(n) has the same order, then T(n) = Θ(n<sup>log<sub>b</sub>a</sup> log n).</li><li>If f(n) is polynomially larger and the regularity condition holds, then T(n) = Θ(f(n)).</li></ul>
+          <p class="small-note">Add at least three fully worked examples scanned from your notebook.</p>
+        </article>
+        <article class="content-card">
+          <span class="number">T02</span><h3>Strassen's Matrix Multiplication</h3>
+          <p>Strassen's divide-and-conquer method multiplies two square matrices by dividing them into four blocks and using seven recursive multiplications instead of eight.</p>
+          <p><strong>Recurrence:</strong> T(n) = 7T(n/2) + Θ(n²)</p>
+          <p><strong>Time complexity:</strong> Θ(n<sup>log₂7</sup>) ≈ Θ(n<sup>2.807</sup>).</p>
+          <p><strong>Applications:</strong> large matrix computations and scientific computing.</p>
+          <p class="small-note">Add worked matrix examples and explain the seven products.</p>
+        </article>
+        <article class="content-card">
+          <span class="number">T03</span><h3>Generating Combinatorial Objects</h3>
+          <p>Combinatorial generation produces arrangements and selections from a finite set.</p>
+          <ul><li><strong>Permutations:</strong> ordered arrangements; n! possibilities.</li><li><strong>Combinations:</strong> selections of size r; C(n,r) possibilities.</li><li><strong>Subsets:</strong> all possible selections; 2ⁿ possibilities.</li></ul>
+          <p><strong>Applications:</strong> scheduling, password-space analysis, test generation and probability.</p>
+        </article>
+        <article class="content-card">
+          <span class="number">T04</span><h3>Topological Sorting using DFS</h3>
+          <p>Topological sorting gives a linear order of vertices in a directed acyclic graph (DAG), such that for every edge u → v, u appears before v.</p>
+          <p>DFS visits adjacent vertices and pushes each vertex onto a stack after all its outgoing neighbours are processed.</p>
+          <p><strong>Time complexity:</strong> O(V + E).</p>
+          <p><strong>Applications:</strong> course prerequisites, build systems and task scheduling.</p>
+        </article>
+        <article class="content-card">
+          <span class="number">T05</span><h3>Skip Lists</h3>
+          <p>A Skip List is a layered linked-list structure. Higher levels provide shortcuts that help locate values quickly. Random levels are assigned to inserted nodes.</p>
+          <p><strong>Expected search/insert/delete:</strong> O(log n). <strong>Worst case:</strong> O(n).</p>
+          <p><strong>Applications:</strong> ordered dictionaries, in-memory indexes and databases.</p>
+        </article>
+        <article class="content-card">
+          <span class="number">T06</span><h3>Boyer–Moore Pattern Matching</h3>
+          <p>Boyer–Moore searches for a pattern by comparing characters from right to left and shifting the pattern using mismatch information.</p>
+          <p>This implementation uses the bad-character rule. A full Boyer–Moore implementation may also use the good-suffix rule.</p>
+          <p><strong>Worst-case complexity:</strong> O(nm) for the basic bad-character implementation shown here; practical performance is often faster.</p>
+          <p><strong>Applications:</strong> text editors, search utilities and document searching.</p>
+        </article>
+        <article class="content-card">
+          <span class="number">T07</span><h3>Travelling Salesperson Problem — Branch and Bound</h3>
+          <p>TSP asks for a minimum-cost tour that starts at a city, visits every other city exactly once, and returns to the starting city.</p>
+          <p>Branch and Bound explores partial tours and uses lower bounds to avoid exploring branches that cannot improve the best complete tour found so far.</p>
+          <p><strong>Worst-case complexity:</strong> exponential. The method can reduce the search in practice, but does not make TSP polynomial-time.</p>
+          <p><strong>Applications:</strong> routing, logistics and production planning.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="labs">
+      <div class="section-heading">
+        <p class="eyebrow">03 / PRACTICAL WORK</p>
+        <h2>Lab experiments</h2>
+        <p>Each experiment includes a problem statement, implementation file, test evidence and analysis. Select a source file to view or download it.</p>
+      </div>
+
+      <div class="lab-list">
+        <article class="lab-card">
+          <div class="lab-title"><span class="number">L01</span><h3>Strassen's Matrix Multiplication</h3></div>
+          <p><strong>Input:</strong> n (power of 2) and two n × n integer matrices A and B. <strong>Output:</strong> C = A × B, computed using conventional and Strassen methods for comparison.</p>
+          <p><strong>Comparison:</strong> Conventional multiplication Θ(n³); Strassen Θ(n<sup>2.807</sup>) asymptotically. Recursive overhead can make Strassen slower for small matrices.</p>
+          <a class="file-link" href="code/strassen.cpp" download>Download C++ source ↧</a>
+          <details><summary>Sample test case</summary><pre>n = 2
+A = 1 2       B = 5 6
+    3 4           7 8
+
+Both results:
+19 22
+43 50</pre></details>
+          <p class="evidence">Evidence to add: three execution screenshots, dry run, expected-vs-actual test table, timing measurements and graph.</p>
+        </article>
+
+        <article class="lab-card">
+          <div class="lab-title"><span class="number">L02</span><h3>Permutations, Combinations and Subsets</h3></div>
+          <p><strong>Input:</strong> n distinct integers and a size r. <strong>Output:</strong> all n! permutations, all C(n,r) combinations and all 2ⁿ subsets.</p>
+          <p><strong>Complexity:</strong> Permutations O(n·n!), combinations O(r·C(n,r)), subsets O(n·2ⁿ) when printing each generated object.</p>
+          <a class="file-link" href="code/combinatorial.cpp" download>Download C++ source ↧</a>
+          <details><summary>Sample test case</summary><pre>Input: n = 3, elements = 1 2 3, r = 2
+Permutations: 6
+Combinations: 1 2 | 1 3 | 2 3
+Subsets: 8 (including the empty set)</pre></details>
+          <p class="evidence">Evidence to add: output screenshots, recursion trace and test cases for r = 0, r = n and invalid r.</p>
+        </article>
+
+        <article class="lab-card">
+          <div class="lab-title"><span class="number">L03</span><h3>Topological Sorting using DFS</h3></div>
+          <p><strong>Input:</strong> V vertices and E directed edges. <strong>Output:</strong> a linear ordering that respects every edge, if the graph is a DAG.</p>
+          <p><strong>Complexity:</strong> O(V + E) time and O(V + E) space using an adjacency list.</p>
+          <a class="file-link" href="code/topological_sort.cpp" download>Download C++ source ↧</a>
+          <details><summary>Sample test case</summary><pre>V = 6, edges:
+5 2
+5 0
+4 0
+4 1
+2 3
+3 1
+
+One valid order: 5 4 2 3 1 0</pre></details>
+          <p class="evidence">Evidence to add: graph drawing, DFS trace, screenshots for a DAG, disconnected graph and cyclic graph.</p>
+        </article>
+
+        <article class="lab-card">
+          <div class="lab-title"><span class="number">L04</span><h3>Skip List operations</h3></div>
+          <p><strong>Input:</strong> menu-driven integer operations. <strong>Output:</strong> a sorted set supporting insert (reject duplicates), search, delete and display.</p>
+          <p><strong>Comparison:</strong> Skip List expected O(log n), worst O(n); balanced search tree operations O(log n).</p>
+          <a class="file-link" href="code/skip_list.cpp" download>Download C++ source ↧</a>
+          <details><summary>Sample test case</summary><pre>Insert: 30, 10, 20
+Insert 20 again: duplicate rejected
+Display: 10 20 30
+Search 20: found
+Delete 10
+Display: 20 30</pre></details>
+          <p class="evidence">Evidence to add: screenshots for insert, duplicate, search, delete and display; compare measured timings with std::set.</p>
+        </article>
+
+        <article class="lab-card">
+          <div class="lab-title"><span class="number">L05</span><h3>Boyer–Moore Pattern Matching</h3></div>
+          <p><strong>Input:</strong> text T and pattern P, each a single word. <strong>Output:</strong> every starting index where P occurs, including overlapping matches.</p>
+          <p><strong>Comparison:</strong> Compare with brute-force matching. The provided implementation uses the bad-character heuristic.</p>
+          <a class="file-link" href="code/boyer_moore.cpp" download>Download C++ source ↧</a>
+          <details><summary>Sample test case</summary><pre>Text: ABABABA
+Pattern: ABA
+Output indices: 0 2 4</pre></details>
+          <p class="evidence">Evidence to add: screenshots for multiple matches, overlapping matches and no match; timing graph against brute force.</p>
+        </article>
+
+        <article class="lab-card">
+          <div class="lab-title"><span class="number">L06</span><h3>Travelling Salesperson Problem</h3></div>
+          <p><strong>Input:</strong> n cities and an n × n cost matrix. <strong>Output:</strong> minimum-cost tour starting and ending at city 0 and visiting every city once.</p>
+          <p><strong>Method:</strong> Branch and Bound explores partial tours and prunes branches using a lower-bound estimate. The problem remains exponential in the worst case.</p>
+          <a class="file-link" href="code/tsp_branch_bound.cpp" download>Download C++ source ↧</a>
+          <details><summary>Sample test case</summary><pre>Cost matrix:
+0  10 15 20
+10  0 35 25
+15 35  0 30
+20 25 30  0
+
+Minimum cost: 80
+One optimal tour: 0 1 3 2 0</pre></details>
+          <p class="evidence">Evidence to add: search-tree/dry-run trace, three test cases and comparison with exhaustive enumeration on small inputs.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="results">
+      <div class="section-heading">
+        <p class="eyebrow">04 / RESULTS & ANALYSIS</p>
+        <h2>Results and performance observations</h2>
+        <p>Use this section to record actual measurements from your own computer. Do not enter estimated values as measured results.</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Experiment</th><th>Correctness evidence</th><th>Performance comparison</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><td>Strassen</td><td>Compare both matrix outputs</td><td>Conventional vs Strassen time</td><td>To be completed</td></tr>
+            <tr><td>Combinatorial generation</td><td>Check n!, C(n,r), 2ⁿ counts</td><td>Record time as n increases</td><td>To be completed</td></tr>
+            <tr><td>Topological sorting</td><td>Verify every edge order</td><td>Record time vs V and E</td><td>To be completed</td></tr>
+            <tr><td>Skip List</td><td>Insert/search/delete checks</td><td>Skip List vs std::set</td><td>To be completed</td></tr>
+            <tr><td>Boyer–Moore</td><td>Compare all match indices</td><td>Boyer–Moore vs brute force</td><td>To be completed</td></tr>
+            <tr><td>TSP</td><td>Verify tour and total cost</td><td>Branch and Bound vs exhaustive</td><td>To be completed</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3>Performance graph</h3>
+      <div class="placeholder-panel">
+        <p><strong>Insert your measured graph here.</strong></p>
+        <p>Create a chart in Google Sheets using input size on the X-axis and average execution time on the Y-axis. Download it as an image and add it to this portfolio or your Google Sites page.</p>
+      </div>
+      <h3>Overall learning outcome</h3>
+      <p>These experiments provide practical experience with divide-and-conquer, recursion, graph traversal, probabilistic data structures, string matching and optimization. They also show why algorithm selection should consider input size, implementation overhead and worst-case behaviour.</p>
+    </section>
+
+    <section id="references">
+      <div class="section-heading">
+        <p class="eyebrow">05 / REFERENCES</p>
+        <h2>References</h2>
+      </div>
+      <ol class="references">
+        <li>Cormen, T. H., Leiserson, C. E., Rivest, R. L. and Stein, C. <em>Introduction to Algorithms</em>. MIT Press.</li>
+        <li><a href="https://www.geeksforgeeks.org/" target="_blank" rel="noopener">GeeksforGeeks</a> — algorithm explanations and examples.</li>
+        <li><a href="https://en.cppreference.com/w/" target="_blank" rel="noopener">cppreference</a> — C++ language and standard library reference.</li>
+        <li>Course notes, classroom materials and laboratory instructions for Design and Analysis of Algorithms.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>DAA Self-Learning Portfolio</strong> · Shravani Killekar</p>
+      <p>Prepared for academic learning and practical demonstration.</p>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
